@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cute To-Do</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>My little to-do list</h1>
+      <button id="theme-toggle" class="icon-btn" aria-label="Switch dark mode">🌙</button>
+    </header>
+
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="What do you want to do today?" maxlength="80" autocomplete="off" required>
+      <button type="submit">Add</button>
+    </form>
+
+    <nav class="filters" aria-label="Filter tasks">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="active">Active</button>
+      <button class="filter" data-filter="done">Done</button>
+    </nav>
+
+    <ul id="task-list"></ul>
+    <p id="empty" class="empty" hidden>Nothing here yet. Add your first task! 🌸</p>
+
+    <footer>
+      <span id="counter">0 tasks left</span>
+      <button id="clear-done" class="link-btn">Clear done</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
